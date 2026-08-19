@@ -20,3 +20,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# WorkBuddy 本地数据
+.workbuddy/
